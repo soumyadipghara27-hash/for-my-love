@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>तुझ्यासाठी — Cosmic Love Portrait</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Sans+Devanagari:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="webgl-canvas"></canvas>
+  <div class="blast-flash" id="blast-flash"></div>
+
+  <header class="hud-top hidden" id="hud-top">
+    <div class="hud-left">
+      <div class="hud-title">तुझ्यासाठी  ·  For You</div>
+      <div class="hud-meta" id="hud-phase">Gathering every word I feel for you…</div>
+    </div>
+    <div class="hud-right">
+      <div class="hud-meta" id="hud-timer">00:00</div>
+      <div class="hud-meta" id="hud-zoom"></div>
+    </div>
+  </header>
+
+  <div class="word-tooltip hidden" id="word-tooltip">
+    <span class="tip-lang" id="tip-lang">MARATHI</span>
+    <span class="tip-sep">·</span>
+    <span class="tip-word" id="tip-word">तुझ्यावर प्रेम आहे</span>
+  </div>
+
+  <footer class="hud-bottom hidden" id="hud-bottom">
+    <p class="poetic-line" id="poetic-line">तुझ्यावर खूप प्रेम आहे — Every word in the universe leads back to you.</p>
+    <nav class="hud-controls">
+      <button class="hud-btn" id="btn-replay">Replay</button>
+      <button class="hud-btn" id="btn-zoom">Zoom In</button>
+      <button class="hud-btn" id="btn-sound">Sound: On</button>
+    </nav>
+  </footer>
+
+  <section class="intro-screen" id="intro-screen">
+    <canvas id="word-rain-canvas" aria-hidden="true"></canvas>
+    <div class="intro-box">
+      <p class="intro-kicker">MADE ONLY FOR YOU</p>
+      <h1 class="intro-marathi">तुझ्यासाठी</h1>
+      <p class="intro-sub">Every word in this universe leads back to you.</p>
+      <button class="begin-btn" id="btn-begin">Tap Me  ♥</button>
+    </div>
+  </section>
+
+  <div class="error-toast hidden" id="error-toast"></div>
+  <div id="love-beat-toast" aria-live="polite"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/config.js?v=cosmic-portrait"></script>
+  <script src="js/audio.js?v=cosmic-portrait"></script>
+  <script src="js/background.js?v=word-rain"></script>
+  <script src="js/portrait.js?v=phase4-tour"></script>
+  <script src="js/main.js?v=word-rain"></script>
+</body>
+</html>
